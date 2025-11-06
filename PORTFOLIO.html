@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<style>
+    main{
+        background-image: url(https://images.unsplash.com/photo-1518655048521-f130df041f66?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=2070);
+        background-repeat: no-repeat;
+        background-size:cover ;
+        background-attachment: fixed;
+        height: 800px;
+        width: 100%;
+        box-shadow:0 0 20px #00aaff ;
+        display: flex;
+    }
+
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-content:space-around;
+        background-color: #eff1f2;
+        padding: 25px;
+        box-shadow:0 0 20px #00aaff ;
+        transition: box-shadow 0.3s glow;
+        margin-bottom: 10px;
+    }
+
+    .navi{
+        display: flex;
+        gap: 40px;
+        margin-right: 40px;
+    }
+
+    img{
+        position: fixed;
+    }
+
+    main div{
+        margin-top: 250px;
+        margin-left: 120px;
+        font-size: 25px;
+    }
+
+    .i{
+        font-size: 50px;
+        color: #00aaff;
+    }
+
+    .o{
+        color: grey;
+    }
+
+    .aboutme{
+        height: 250px;
+        width: 100%;
+        border-style: solid;
+        border-color: #00aaff;
+        opacity: 100%;
+        box-shadow: 0 0 20px #00aaff ;
+        transition: box-shadow 0.3s glow;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    p{
+        padding: 50px;
+        display: flex;
+        align-items: center;
+        justify-items: center;
+        color: #024465;
+    }
+
+    button{
+        height: 40px;
+        width: 130px;
+        background-color: #00aaff;
+        border-radius: 5px;
+        margin-left: 280px;
+        border-style: solid;
+        border-color: #00aaff;
+        color: white;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    section{
+        height: 500px;
+        border: 2px;
+        box-shadow:0 0 20px #00aaff ;
+        display: flex;
+        padding: 80px;
+        padding-top: 160px;
+        justify-content: space-between;
+    }
+
+    .cards{
+        height: 360px;
+        width: 400px;
+        border: solid 1px #00aaff;
+        background-color: #d9eff9;
+        opacity: 100%;
+        box-shadow: 0 0 20px #00aaff ;
+        transition: 0.3s;
+        padding: 20px;
+    }
+
+    .project{
+        text-align: center;
+        width: 100%;
+    }
+
+    .skills{
+        height: 150px;
+        width: 134vh;
+        border: solid 1px #00aaff;
+        box-shadow: 0 0 20px #00aaff ;
+        display: flex;
+        padding: 50px;
+        padding-left: 280px;
+        gap: 100px;
+        align-items: center;
+        justify-items: center;
+    }
+
+    .skil{
+        height: 20px;
+        width: 60px;
+        border: solid 1px #00aaff;
+        background-color: #d9eff9;
+        opacity: 100%;
+        box-shadow: 0 0 10px #00aaff ;
+        padding: 20px;
+        border-radius: 10px;
+        align-items: center;
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    footer{
+        height: 80px;
+        width: 100%;
+        border: solid 1px #00aaff;
+        background-color: #f5f7f7;
+        opacity: 100%;
+        box-shadow: 0 0 20px #00aaff ;
+        margin-top: 30px;
+        display: flex;
+        align-items: center;
+        justify-items: center;
+    }
+
+    .foot{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        margin-left: 43%;
+    }
+
+    a{
+        text-decoration: none;
+        color: #030404;
+        transition: color 0.3s ease;
+    }
+
+    iframe{
+        height: 400px;
+        width: 800px;
+        border: solid 1px #00aaff;
+        background-color: #d9eff9;
+        opacity: 100%;
+        box-shadow: 0 0 20px #00aaff ;
+        transition: box-shadow 0.3s glow;
+    }
+
+    .cards-i{
+        font-family: Georgia;
+        font-size: larger;
+        font-style: oblique;
+        height: 60px;
+        width: 40px;
+        border: 2px;
+    }
+    a:hover {
+        color: #00aaff;
+    }
+
+    button:hover {
+        background-color: white;
+        color: #00aaff;
+        border: 2px solid #00aaff;
+        box-shadow: 0 0 10px #00aaff;
+    }
+
+    .cards:hover {
+        transform: scale(1.00);
+        box-shadow: 0 0 30px #00aaff;
+    }
+
+    .skil:hover {
+        background-color: #00aaff;
+        color: white;
+        transform: scale(1.1);
+        box-shadow: 0 0 15px #00aaff;
+    }
+
+    header:hover {
+        box-shadow: 0 0 30px #00aaff;
+    }
+
+</style>
+<body>
+    <header>
+        <div><strong>Omm Prakash Lenka</strong></div>
+        <div class="navi">
+            <nav><span> <a href="#aboutme" target="_parent">About Me</a> </span></nav>
+            <nav><span><a href="#projects" target="_parent">Projects</a></span></nav>
+            <nav><span><a href="#skills" target="_parent">Skills</a></span></nav>
+            <nav><span><a href="#contact" target="_parent">Contact</a></span></nav>
+        </div>
+    </header>
+
+    <main>
+        <div>
+            <h1>Hi , I am <span class="i">Omm Prakash Lenka</span></h1>
+            <h4 class="o">UI/UX Designer & Front-End Developer crafting digital experiences.</h4>
+            <button><a href="#projects" target="_parent">See My Work</a></button>
+        </div>
+    </main>
+
+    <span class="project" id="aboutme"><h1> About Me</h1></span>
+    <div class="aboutme">
+        <p>
+            I’m a passionate student creator with a strong interest in Videography, Photography, Posters <br>
+            and Editing. I enjoy bringing creative ideas to life through videos and reels that connect with<br>
+            people and reflect real stories.I love to create concept photography too. <br><br>
+            Over time, I’ve developed skills in video editing, visual storytelling,social media and content creation.<br>
+            I’m always eager to learn and improve. I have worked and designed more than 20+ posters and <br>
+            30+ hours on Canva and Photoshop for personal and professional works.
+        </p>
+    </div>
+
+    <span class="project" id="projects"><h1> My Projects</h1></span>
+    <section>
+        <div class="cards"> 
+            <ul>   
+                <span class="cards-i">Recent Projects</span><br>
+                <span><a href="https://techieomm.github.io/Practice-Program/Landkit.html" target="iframe">Landkit</a></span><br>
+                <span><a href="https://techieomm.github.io/Practice-Program/youtubedemo.html" target="iframe">Youtube Demo</a></span><br>
+                <span><a href="https://techieomm.github.io/Practice-Program/amazonlogin.html" target="iframe">Amazon Login Demo</a></span><br>
+                <span><a href="https://techieomm.github.io/Practice-Program/header.html" target="iframe">Header Clone</a></span><br>
+                <span><a href="https://techieomm.github.io/Practice-Program/Sirfashion.html" target="iframe">Fashion</a></span><br>
+                <span><a href="https://techieomm.github.io/Practice-Program/pageination.html" target="iframe">Pageination</a></span><br>
+                <span><a href="https://techieomm.github.io/Practice-Program/netflix.html" target="iframe">Netflix</a></span><br>
+                <span><a href="https://techieomm.github.io/Practice-Program/landing_2.html" target="iframe">Cards</a></span><br>
+                <span><a href="https://techieomm.github.io/Practice-Program/flex.html" target="iframe">Display Flex</a></span><br>
+
+
+            </ul>
+        </div>
+        <div class="cards1">
+            <iframe name="iframe"></iframe>
+        </div>
+    </section>
+
+    <span class="project" id="skills"><h1> Technical Skills</h1></span>
+    <div class="skills">
+        <div class="skil">HTML</div>
+        <div class="skil">CSS</div>
+        <div class="skil">Canva</div>
+        <div class="skil">Video Editing</div>
+        <div class="skil">C</div>
+    </div>
+
+    <span class="project" id="contact"><h1> Contact Me</h1></span>
+    <footer>
+        <span class="foot"><a href="mailto:omlenka22@gmail.com">omlenka22@gmail.com</a></span> 
+    </footer>
+</body>
+</html>
